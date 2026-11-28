@@ -1,5 +1,5 @@
 {
-  "bankroll": 7912.089499999906,
+  "bankroll": 7924.747699999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -169,34 +169,6 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
-    },
-    {
-      "series_slug": "paris-daily-weather",
-      "event_date": "2026-11-28",
-      "question": "Will the highest temperature in Paris be 5\u00b0C on November 28?",
-      "condition_id": "0x307099e9ab77d754395559c3a893a153253b1b83ae8a78ce021ef0cabb65fa5e",
-      "temp_str": "5\u00b0C",
-      "direction": "BUY_NO",
-      "token_id": "78255880496552333960510129042498149235192012282149679252656221399678834619638",
-      "token_yes": "9653638110603160453643967146442243486649683026214287890815000316946670231496",
-      "model_prob_gaussian": 0.2310781941048765,
-      "entry_prob": 0.395,
-      "model_prob": 0.2311,
-      "edge": -0.3739,
-      "net_edge": 0.362,
-      "size_usd": 5.0,
-      "forecast_temp_c": 4.0,
-      "forecast_horizon_days": 0,
-      "data_source": "observation",
-      "observed_max_c": 0.0,
-      "source_model": "band_rule",
-      "status": "OPEN",
-      "opened_at": "2026-11-28T01:31:35.263415+00:00",
-      "entry_fee": 0.1512,
-      "closed_at": "",
-      "pnl_usd": 0.0,
-      "resolved_temp": null,
-      "obs_source": "metar"
     },
     {
       "series_slug": "milan-daily-weather",
@@ -146334,12 +146306,40 @@
       "pnl_usd": -5.2025,
       "resolved_temp": 14.0,
       "obs_source": "metar"
+    },
+    {
+      "series_slug": "paris-daily-weather",
+      "event_date": "2026-11-28",
+      "question": "Will the highest temperature in Paris be 5\u00b0C on November 28?",
+      "condition_id": "0x307099e9ab77d754395559c3a893a153253b1b83ae8a78ce021ef0cabb65fa5e",
+      "temp_str": "5\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "78255880496552333960510129042498149235192012282149679252656221399678834619638",
+      "token_yes": "9653638110603160453643967146442243486649683026214287890815000316946670231496",
+      "model_prob_gaussian": 0.2310781941048765,
+      "entry_prob": 0.395,
+      "model_prob": 0.2311,
+      "edge": -0.3739,
+      "net_edge": 0.362,
+      "size_usd": 5.0,
+      "forecast_temp_c": 4.0,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 0.0,
+      "source_model": "band_rule",
+      "status": "WON",
+      "opened_at": "2026-11-28T01:31:35.263415+00:00",
+      "entry_fee": 0.1512,
+      "closed_at": "2026-11-28T23:31:07.549904+00:00",
+      "pnl_usd": 7.507,
+      "resolved_temp": 6.0,
+      "obs_source": "metar"
     }
   ],
-  "total_pnl": -2005.3438,
-  "n_won": 1527,
+  "total_pnl": -1997.8368,
+  "n_won": 1528,
   "n_lost": 3788,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-11-28T23:02:14.637428+00:00"
+  "last_updated": "2026-11-28T23:31:42.483583+00:00"
 }
