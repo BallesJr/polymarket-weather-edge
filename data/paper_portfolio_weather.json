@@ -1,5 +1,5 @@
 {
-  "bankroll": 7889.867999999906,
+  "bankroll": 7884.684299999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -585,6 +585,34 @@
       "status": "OPEN",
       "opened_at": "2026-11-29T04:01:50.059114+00:00",
       "entry_fee": 0.1525,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "taipei-daily-weather",
+      "event_date": "2026-11-29",
+      "question": "Will the highest temperature in Taipei be 23\u00b0C on November 29?",
+      "condition_id": "0x475a7a82084bafeda674ef14053843be753078c126118b2d68b982d7b1cc99e8",
+      "temp_str": "23\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "92918295730764815116948334498121586622943834200426281843289293356264015875899",
+      "token_yes": "97415229630749232091051879985127263015103865743921722618257940068218213355142",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.265,
+      "model_prob": 0.4895,
+      "edge": -0.2455,
+      "net_edge": 0.2358,
+      "size_usd": 5.0,
+      "forecast_temp_c": 21.1,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 23.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-11-29T05:31:37.450224+00:00",
+      "entry_fee": 0.1837,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -146677,5 +146705,5 @@
   "n_lost": 3792,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-11-29T05:02:12.352124+00:00"
+  "last_updated": "2026-11-29T05:31:37.621434+00:00"
 }
