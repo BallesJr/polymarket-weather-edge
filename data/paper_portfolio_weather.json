@@ -1,5 +1,5 @@
 {
-  "bankroll": 7884.684299999906,
+  "bankroll": 7879.528099999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -613,6 +613,34 @@
       "status": "OPEN",
       "opened_at": "2026-11-29T05:31:37.450224+00:00",
       "entry_fee": 0.1837,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "milan-daily-weather",
+      "event_date": "2026-11-29",
+      "question": "Will the highest temperature in Milan be 8\u00b0C on November 29?",
+      "condition_id": "0x2c8122609bd35c2638ffccda5ca6803bfc1fd1c6cc158f1b0425884f20c48ab5",
+      "temp_str": "8\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "55645828586027645812910462156206739312106028701115730542344721778185454677495",
+      "token_yes": "40129957948106220795733908975427768338709595628808523886549313466619100667664",
+      "model_prob_gaussian": 0.33905312041498703,
+      "entry_prob": 0.375,
+      "model_prob": 0.3391,
+      "edge": -0.2859,
+      "net_edge": 0.2742,
+      "size_usd": 5.0,
+      "forecast_temp_c": 7.3,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 1.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-11-29T06:01:55.191251+00:00",
+      "entry_fee": 0.1562,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -146705,5 +146733,5 @@
   "n_lost": 3792,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-11-29T05:31:37.621434+00:00"
+  "last_updated": "2026-11-29T06:01:55.191985+00:00"
 }
