@@ -1,5 +1,5 @@
 {
-  "bankroll": 7881.960699999906,
+  "bankroll": 7876.796899999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -585,6 +585,34 @@
       "status": "OPEN",
       "opened_at": "2026-11-29T10:57:29.422231+00:00",
       "entry_fee": 0.155,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "miami-daily-weather",
+      "event_date": "2026-11-29",
+      "question": "Will the highest temperature in Miami be between 80-81\u00b0F on November 29?",
+      "condition_id": "0xb23c33ede31a676a9a736322a3ed47eec64033a7af8ccba971a609b5e55913af",
+      "temp_str": "between 80-81\u00b0F",
+      "direction": "BUY_NO",
+      "token_id": "72632807415581676871843984856024596877429522067158791704409544140025119533202",
+      "token_yes": "25769717668743743394763841082305881328695981671717906847979302440700900029952",
+      "model_prob_gaussian": 0.03007232620009581,
+      "entry_prob": 0.345,
+      "model_prob": 0.0301,
+      "edge": -0.6249,
+      "net_edge": 0.6136,
+      "size_usd": 5.0,
+      "forecast_temp_c": 24.7,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 25.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-11-29T15:02:32.081125+00:00",
+      "entry_fee": 0.1638,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -146929,5 +146957,5 @@
   "n_lost": 3798,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-11-29T14:31:58.454355+00:00"
+  "last_updated": "2026-11-29T15:02:32.082076+00:00"
 }
