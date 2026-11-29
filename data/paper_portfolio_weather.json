@@ -1,5 +1,5 @@
 {
-  "bankroll": 7884.432399999906,
+  "bankroll": 7879.279899999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -585,6 +585,34 @@
       "status": "OPEN",
       "opened_at": "2026-11-29T07:31:48.094756+00:00",
       "entry_fee": 0.185,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "munich-daily-weather",
+      "event_date": "2026-11-29",
+      "question": "Will the highest temperature in Munich be -2\u00b0C on November 29?",
+      "condition_id": "0xbcb1aa22b466c7a083e8e209f4ae380ae5695a67a6a813fd59e9d3df320a3eca",
+      "temp_str": "-2\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "47803888285862910502467464374354540865413994576737922874226408763721511894051",
+      "token_yes": "115728944095655941700293254283686481470503795394488096320309924279297413048632",
+      "model_prob_gaussian": 0.08984282819068773,
+      "entry_prob": 0.39,
+      "model_prob": 0.0898,
+      "edge": -0.5202,
+      "net_edge": 0.5083,
+      "size_usd": 5.0,
+      "forecast_temp_c": -0.5,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": -2.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-11-29T08:01:52.994371+00:00",
+      "entry_fee": 0.1525,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -146845,5 +146873,5 @@
   "n_lost": 3796,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-11-29T07:31:48.095633+00:00"
+  "last_updated": "2026-11-29T08:01:52.995225+00:00"
 }
