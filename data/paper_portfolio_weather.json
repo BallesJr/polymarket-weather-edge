@@ -1,5 +1,5 @@
 {
-  "bankroll": 7895.020499999906,
+  "bankroll": 7889.867999999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -557,6 +557,34 @@
       "status": "OPEN",
       "opened_at": "2026-11-29T02:31:39.288722+00:00",
       "entry_fee": 0.1564,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "tel-aviv-daily-weather",
+      "event_date": "2026-11-29",
+      "question": "Will the highest temperature in Tel Aviv be 23\u00b0C on November 29?",
+      "condition_id": "0xe2e6b0fd2c35836165bf58eb443f9f055fcb5e834f6c8f03babeda1905dfbeed",
+      "temp_str": "23\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "73838515427317973672804406493065513999622007048881537079371994221748085862727",
+      "token_yes": "105266748404487909603100365687515142228729123206600310482191384530723984792433",
+      "model_prob_gaussian": 0.4575854521093141,
+      "entry_prob": 0.39,
+      "model_prob": 0.4576,
+      "edge": -0.1524,
+      "net_edge": 0.1405,
+      "size_usd": 5.0,
+      "forecast_temp_c": 23.3,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 20.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-11-29T04:01:50.059114+00:00",
+      "entry_fee": 0.1525,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -146649,5 +146677,5 @@
   "n_lost": 3792,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-11-29T03:31:46.411232+00:00"
+  "last_updated": "2026-11-29T04:01:50.060083+00:00"
 }
