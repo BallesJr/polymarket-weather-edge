@@ -1,5 +1,5 @@
 {
-  "bankroll": 7811.5148999999055,
+  "bankroll": 7806.349899999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -697,6 +697,34 @@
       "status": "OPEN",
       "opened_at": "2026-11-30T11:02:38.425727+00:00",
       "entry_fee": 0.1638,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "london-daily-weather",
+      "event_date": "2026-11-30",
+      "question": "Will the highest temperature in London be 13\u00b0C on November 30?",
+      "condition_id": "0x90ae62ad6c44a41a3d73d5793c162aca538678abe6f3fdb05fbde9bece778d97",
+      "temp_str": "13\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "87595448056464084822418681111933880600502068485803617281264040027921874525539",
+      "token_yes": "84917557421722057399245764614851798979648733876002566186061829674627331590974",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.33999999999999997,
+      "model_prob": 0.4895,
+      "edge": -0.1705,
+      "net_edge": 0.1593,
+      "size_usd": 5.0,
+      "forecast_temp_c": 12.2,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 13.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-11-30T11:31:49.505775+00:00",
+      "entry_fee": 0.165,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -147685,5 +147713,5 @@
   "n_lost": 3817,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-11-30T11:02:38.426359+00:00"
+  "last_updated": "2026-11-30T11:31:49.506480+00:00"
 }
