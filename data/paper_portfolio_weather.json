@@ -1,5 +1,5 @@
 {
-  "bankroll": 7858.045499999906,
+  "bankroll": 7852.849199999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -529,6 +529,34 @@
       "status": "OPEN",
       "opened_at": "2026-11-30T06:31:47.603724+00:00",
       "entry_fee": 0.1688,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "chengdu-daily-weather",
+      "event_date": "2026-11-30",
+      "question": "Will the highest temperature in Chengdu be 17\u00b0C on November 30?",
+      "condition_id": "0x3a1aaafcf7dd6683fac57dd3c164a225625bece63725b0607a274a8a1319f803",
+      "temp_str": "17\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "59592658890713848306873941326228850739446549399746235456135586294879342487502",
+      "token_yes": "1985406728005627407550705782742080487620957633077539214058405912616154921337",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.21499999999999997,
+      "model_prob": 0.4895,
+      "edge": -0.2955,
+      "net_edge": 0.2871,
+      "size_usd": 5.0,
+      "forecast_temp_c": 16.9,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 17.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-11-30T07:01:57.414218+00:00",
+      "entry_fee": 0.1963,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -147433,5 +147461,5 @@
   "n_lost": 3814,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-11-30T06:31:47.604308+00:00"
+  "last_updated": "2026-11-30T07:01:57.414963+00:00"
 }
