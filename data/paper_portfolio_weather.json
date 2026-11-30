@@ -1,5 +1,5 @@
 {
-  "bankroll": 7843.010799999905,
+  "bankroll": 7837.810799999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -501,6 +501,34 @@
       "status": "OPEN",
       "opened_at": "2026-11-30T15:32:06.215691+00:00",
       "entry_fee": 0.1512,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "buenos-aires-daily-weather",
+      "event_date": "2026-11-30",
+      "question": "Will the highest temperature in Buenos Aires be 35\u00b0C on November 30?",
+      "condition_id": "0x31b914dc8f225fc1ab978b359e908ace76d04fc3135f911c1b0928e5e8d31113",
+      "temp_str": "35\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "4963998330356785596659373202030387597857064629857333105422445853836985334400",
+      "token_yes": "70717794594095674561624671108466258510178645040417360355253806022489570121661",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.19999999999999996,
+      "model_prob": 0.4895,
+      "edge": -0.3105,
+      "net_edge": 0.3025,
+      "size_usd": 5.0,
+      "forecast_temp_c": 34.8,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 35.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-11-30T17:02:43.400973+00:00",
+      "entry_fee": 0.2,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -147741,5 +147769,5 @@
   "n_lost": 3823,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-11-30T16:32:42.676269+00:00"
+  "last_updated": "2026-11-30T17:02:43.401801+00:00"
 }
