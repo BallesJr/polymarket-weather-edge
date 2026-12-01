@@ -1,5 +1,5 @@
 {
-  "bankroll": 7835.014599999907,
+  "bankroll": 7852.558499999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -197,34 +197,6 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
-    },
-    {
-      "series_slug": "jeddah-daily-weather",
-      "event_date": "2026-12-01",
-      "question": "Will the highest temperature in Jeddah be 30\u00b0C on December 1?",
-      "condition_id": "0x5c5af0fcf06fa23b85bda60dc4bb841a187ce15988717119babc6691667716a9",
-      "temp_str": "30\u00b0C",
-      "direction": "BUY_NO",
-      "token_id": "93014474378948171424154276148850803247727023224882868548315019390596051213027",
-      "token_yes": "36513438384609571225362412989870709944999756301113747044524803364656180057132",
-      "model_prob_gaussian": 0.48946186884544657,
-      "entry_prob": 0.28500000000000003,
-      "model_prob": 0.4895,
-      "edge": -0.2255,
-      "net_edge": 0.2153,
-      "size_usd": 5.0,
-      "forecast_temp_c": 28.3,
-      "forecast_horizon_days": 0,
-      "data_source": "observation",
-      "observed_max_c": 30.0,
-      "source_model": "band_rule",
-      "status": "OPEN",
-      "opened_at": "2026-12-01T03:31:54.113619+00:00",
-      "entry_fee": 0.1787,
-      "closed_at": "",
-      "pnl_usd": 0.0,
-      "resolved_temp": null,
-      "obs_source": "metar"
     },
     {
       "series_slug": "amsterdam-daily-weather",
@@ -148574,12 +148546,40 @@
       "pnl_usd": 10.9565,
       "resolved_temp": 23.9,
       "obs_source": "metar"
+    },
+    {
+      "series_slug": "jeddah-daily-weather",
+      "event_date": "2026-12-01",
+      "question": "Will the highest temperature in Jeddah be 30\u00b0C on December 1?",
+      "condition_id": "0x5c5af0fcf06fa23b85bda60dc4bb841a187ce15988717119babc6691667716a9",
+      "temp_str": "30\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "93014474378948171424154276148850803247727023224882868548315019390596051213027",
+      "token_yes": "36513438384609571225362412989870709944999756301113747044524803364656180057132",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.28500000000000003,
+      "model_prob": 0.4895,
+      "edge": -0.2255,
+      "net_edge": 0.2153,
+      "size_usd": 5.0,
+      "forecast_temp_c": 28.3,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 30.0,
+      "source_model": "band_rule",
+      "status": "WON",
+      "opened_at": "2026-12-01T03:31:54.113619+00:00",
+      "entry_fee": 0.1787,
+      "closed_at": "2026-12-01T21:31:10.165106+00:00",
+      "pnl_usd": 12.3652,
+      "resolved_temp": 34.0,
+      "obs_source": "metar"
     }
   ],
-  "total_pnl": -2066.8253,
-  "n_won": 1549,
+  "total_pnl": -2054.4601000000002,
+  "n_won": 1550,
   "n_lost": 3843,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-01T21:03:05.471796+00:00"
+  "last_updated": "2026-12-01T21:32:26.066977+00:00"
 }
