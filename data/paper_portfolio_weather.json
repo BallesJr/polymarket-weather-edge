@@ -1,5 +1,5 @@
 {
-  "bankroll": 7800.243799999909,
+  "bankroll": 7795.09379999991,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -669,6 +669,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-02T16:03:31.453195+00:00",
       "entry_fee": 0.1988,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "austin-daily-weather",
+      "event_date": "2026-12-02",
+      "question": "Will the highest temperature in Austin be between 76-77\u00b0F on December 2?",
+      "condition_id": "0xf513823a91e53f17f3bab00b091110f09d8166fb8e4218e236d6a47a2d859d8c",
+      "temp_str": "between 76-77\u00b0F",
+      "direction": "BUY_NO",
+      "token_id": "65897693588270491026504806639120259822352147432504587833802917718552630337606",
+      "token_yes": "93281442199212845268168634933442153864267897289418445390805706516478675868534",
+      "model_prob_gaussian": 0.46271927783090605,
+      "entry_prob": 0.4,
+      "model_prob": 0.4627,
+      "edge": -0.1373,
+      "net_edge": 0.1253,
+      "size_usd": 5.0,
+      "forecast_temp_c": 24.2,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 17.2,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-02T16:33:35.386674+00:00",
+      "entry_fee": 0.15,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -149253,5 +149281,5 @@
   "n_lost": 3856,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-02T16:03:31.454014+00:00"
+  "last_updated": "2026-12-02T16:33:35.387380+00:00"
 }
