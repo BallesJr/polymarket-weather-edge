@@ -1,5 +1,5 @@
 {
-  "bankroll": 7847.689299999908,
+  "bankroll": 7837.385599999909,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -505,6 +505,62 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": "openmeteo"
+    },
+    {
+      "series_slug": "lucknow-daily-weather",
+      "event_date": "2026-12-02",
+      "question": "Will the highest temperature in Lucknow be 24\u00b0C on December 2?",
+      "condition_id": "0x599e34027fdfa734cf1f12573ba1be5296b6c3c9c21d2b61b04ae01727ebcca2",
+      "temp_str": "24\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "83256826539988769664125479712526258249157114563504365949377184255675229630033",
+      "token_yes": "7950670470995175684122228114207432442134814770371139977317232402179935396453",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.385,
+      "model_prob": 0.4895,
+      "edge": -0.1255,
+      "net_edge": 0.1137,
+      "size_usd": 5.0,
+      "forecast_temp_c": 24.0,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 14.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-02T00:31:48.939193+00:00",
+      "entry_fee": 0.1537,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "cape-town-daily-weather",
+      "event_date": "2026-12-02",
+      "question": "Will the highest temperature in Cape Town be 23\u00b0C on December 2?",
+      "condition_id": "0x90483dd455fe651aa109c062892a9c030d650e61f16934d4a2729aec07d9a8b3",
+      "temp_str": "23\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "5003148946091434810076940889408681911960607155892983090758995791932738909699",
+      "token_yes": "94768692914914810553464586903642638261507356852113384205145155547840941083315",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.4,
+      "model_prob": 0.4895,
+      "edge": -0.1105,
+      "net_edge": 0.0985,
+      "size_usd": 5.0,
+      "forecast_temp_c": 23.0,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 18.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-02T00:31:49.111993+00:00",
+      "entry_fee": 0.15,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
     }
   ],
   "closed_trades": [
@@ -148833,5 +148889,5 @@
   "n_lost": 3849,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-02T00:02:51.185364+00:00"
+  "last_updated": "2026-12-02T00:31:49.113195+00:00"
 }
