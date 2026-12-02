@@ -1,5 +1,5 @@
 {
-  "bankroll": 7808.9826999999095,
+  "bankroll": 7803.820199999909,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -501,6 +501,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-02T16:33:35.386674+00:00",
       "entry_fee": 0.15,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "toronto-daily-weather",
+      "event_date": "2026-12-02",
+      "question": "Will the highest temperature in Toronto be 9\u00b0C on December 2?",
+      "condition_id": "0x2a253df9330921184f102223fc34616822c9c42225b206d12cb1d97004be59a5",
+      "temp_str": "9\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "50919238209522705684215211986197360517570574143153118553599242464450860220733",
+      "token_yes": "13780507675636713185735631949470572182667987940753953309151770476451794277048",
+      "model_prob_gaussian": 0.2310781941048765,
+      "entry_prob": 0.35,
+      "model_prob": 0.2311,
+      "edge": -0.4189,
+      "net_edge": 0.4075,
+      "size_usd": 5.0,
+      "forecast_temp_c": 7.3,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 8.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-02T17:32:23.057110+00:00",
+      "entry_fee": 0.1625,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -149281,5 +149309,5 @@
   "n_lost": 3862,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-02T17:04:00.384454+00:00"
+  "last_updated": "2026-12-02T17:32:23.058061+00:00"
 }
