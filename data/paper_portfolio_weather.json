@@ -1,5 +1,5 @@
 {
-  "bankroll": 7836.838499999909,
+  "bankroll": 7831.688499999909,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -585,6 +585,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-02T03:02:12.575404+00:00",
       "entry_fee": 0.1588,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "singapore-daily-weather",
+      "event_date": "2026-12-02",
+      "question": "Will the highest temperature in Singapore be 33\u00b0C on December 2?",
+      "condition_id": "0x65b53c9552313d2fb1ce5b6b25e1578c8ab0869057373900b66b35b30c4cb2fd",
+      "temp_str": "33\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "84615958071336591576001800308370834891136542117193486853793283421760934426113",
+      "token_yes": "86093813797627231051262036018002845198699562846132393311625065535064531725966",
+      "model_prob_gaussian": 0.2310781941048765,
+      "entry_prob": 0.4,
+      "model_prob": 0.2311,
+      "edge": -0.3689,
+      "net_edge": 0.3569,
+      "size_usd": 5.0,
+      "forecast_temp_c": 30.4,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 32.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-02T04:02:11.330901+00:00",
+      "entry_fee": 0.15,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -148973,5 +149001,5 @@
   "n_lost": 3850,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-02T03:31:28.831691+00:00"
+  "last_updated": "2026-12-02T04:02:11.331575+00:00"
 }
