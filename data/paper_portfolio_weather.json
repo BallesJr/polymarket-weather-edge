@@ -1,5 +1,5 @@
 {
-  "bankroll": 7788.63259999991,
+  "bankroll": 7783.47509999991,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -445,6 +445,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-03T08:32:41.506312+00:00",
       "entry_fee": 0.1713,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "houston-daily-weather",
+      "event_date": "2026-12-03",
+      "question": "Will the highest temperature in Houston be between 82-83\u00b0F on December 3?",
+      "condition_id": "0x024eee4f5a6776d48e3b9251a65208ba1d000b00000000000000000000000600",
+      "temp_str": "between 82-83\u00b0F",
+      "direction": "BUY_NO",
+      "token_id": "1044084523206238558979592787825278407920527156094644660622924282331387659777",
+      "token_yes": "1044084523206238558979592787825278407920527156094644660622924282331387659776",
+      "model_prob_gaussian": 0.13288252878545515,
+      "entry_prob": 0.37,
+      "model_prob": 0.1329,
+      "edge": -0.4971,
+      "net_edge": 0.4854,
+      "size_usd": 5.0,
+      "forecast_temp_c": 26.7,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 24.4,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-03T13:47:11.334850+00:00",
+      "entry_fee": 0.1575,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -149785,5 +149813,5 @@
   "n_lost": 3877,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-03T13:32:01.899276+00:00"
+  "last_updated": "2026-12-03T13:47:11.335844+00:00"
 }
