@@ -1,5 +1,5 @@
 {
-  "bankroll": 7778.87849999991,
+  "bankroll": 7773.70719999991,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -473,6 +473,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-03T07:31:58.032371+00:00",
       "entry_fee": 0.1537,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "denver-daily-weather",
+      "event_date": "2026-12-03",
+      "question": "Will the highest temperature in Denver be between 40-41\u00b0F on December 3?",
+      "condition_id": "0x020c5c79b6dd61e514a4c4d879dc4ff53c000b00000000000000000000000500",
+      "temp_str": "between 40-41\u00b0F",
+      "direction": "BUY_NO",
+      "token_id": "926466104019233367219682482151379079359167831718833936049050054440809137409",
+      "token_yes": "926466104019233367219682482151379079359167831718833936049050054440809137408",
+      "model_prob_gaussian": 0.08719439087477115,
+      "entry_prob": 0.31499999999999995,
+      "model_prob": 0.0872,
+      "edge": -0.5978,
+      "net_edge": 0.587,
+      "size_usd": 5.0,
+      "forecast_temp_c": 6.3,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 4.4,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-03T08:32:41.506312+00:00",
+      "entry_fee": 0.1713,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -149757,5 +149785,5 @@
   "n_lost": 3876,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-03T08:02:49.680986+00:00"
+  "last_updated": "2026-12-03T08:32:41.507253+00:00"
 }
