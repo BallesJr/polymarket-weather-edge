@@ -1,5 +1,5 @@
 {
-  "bankroll": 7789.827999999909,
+  "bankroll": 7784.668099999909,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -417,6 +417,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-04T06:32:55.500378+00:00",
       "entry_fee": 0.1875,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "sao-paulo-daily-weather",
+      "event_date": "2026-12-04",
+      "question": "Will the highest temperature in Sao Paulo be 23\u00b0C or higher on December 4?",
+      "condition_id": "0x02659dfbf515f9edd3557a44fa107c6851000b00000000000000000000000a00",
+      "temp_str": "23\u00b0C or higher",
+      "direction": "BUY_NO",
+      "token_id": "1084167617642761145510248008932709353165123611220324200397489770872973560321",
+      "token_yes": "1084167617642761145510248008932709353165123611220324200397489770872973560320",
+      "model_prob_gaussian": 0.39619821540119604,
+      "entry_prob": 0.36050000000000004,
+      "model_prob": 0.3962,
+      "edge": -0.2433,
+      "net_edge": 0.2318,
+      "size_usd": 5.0,
+      "forecast_temp_c": 22.3,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 17.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-04T08:02:48.016224+00:00",
+      "entry_fee": 0.1599,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -150177,5 +150205,5 @@
   "n_lost": 3888,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-04T07:32:08.180734+00:00"
+  "last_updated": "2026-12-04T08:02:48.017029+00:00"
 }
