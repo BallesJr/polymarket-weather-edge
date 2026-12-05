@@ -1,5 +1,5 @@
 {
-  "bankroll": 7745.47009999991,
+  "bankroll": 7740.280099999911,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -449,6 +449,34 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
+    },
+    {
+      "series_slug": "paris-daily-weather",
+      "event_date": "2026-12-05",
+      "question": "Will the highest temperature in Paris be 6\u00b0C on December 5?",
+      "condition_id": "0x022098e852c3441dda2ef13cfbe5d52092000b00000000000000000000000400",
+      "temp_str": "6\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "962220132107715743101334956532932887193624066967681924735772721914591577089",
+      "token_yes": "962220132107715743101334956532932887193624066967681924735772721914591577088",
+      "model_prob_gaussian": 0.37378586717787243,
+      "entry_prob": 0.24,
+      "model_prob": 0.3738,
+      "edge": -0.3862,
+      "net_edge": 0.3771,
+      "size_usd": 5.0,
+      "forecast_temp_c": 6.6,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 6.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-05T01:31:42.087944+00:00",
+      "entry_fee": 0.19,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
     }
   ],
   "closed_trades": [
@@ -150569,5 +150597,5 @@
   "n_lost": 3899,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-05T01:01:44.609710+00:00"
+  "last_updated": "2026-12-05T01:31:42.088826+00:00"
 }
