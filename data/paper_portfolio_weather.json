@@ -1,5 +1,5 @@
 {
-  "bankroll": 7724.8226999999115,
+  "bankroll": 7719.6414999999115,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -529,6 +529,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-05T03:01:49.499897+00:00",
       "entry_fee": 0.1537,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "cape-town-daily-weather",
+      "event_date": "2026-12-05",
+      "question": "Will the highest temperature in Cape Town be 23\u00b0C on December 5?",
+      "condition_id": "0x0286fed5189307b342826bf6a403fcbbb5000b00000000000000000000000600",
+      "temp_str": "23\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1143141992475540849524349338832700500794419338487059702491065873861277910529",
+      "token_yes": "1143141992475540849524349338832700500794419338487059702491065873861277910528",
+      "model_prob_gaussian": 0.08984282819068773,
+      "entry_prob": 0.275,
+      "model_prob": 0.0898,
+      "edge": -0.6352,
+      "net_edge": 0.6252,
+      "size_usd": 5.0,
+      "forecast_temp_c": 24.5,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 16.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-05T03:31:40.279912+00:00",
+      "entry_fee": 0.1812,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -150681,5 +150709,5 @@
   "n_lost": 3900,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-05T03:01:49.500562+00:00"
+  "last_updated": "2026-12-05T03:31:40.281588+00:00"
 }
