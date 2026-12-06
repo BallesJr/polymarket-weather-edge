@@ -1,5 +1,5 @@
 {
-  "bankroll": 7745.9333999999135,
+  "bankroll": 7740.744899999913,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -501,6 +501,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-06T22:03:20.366083+00:00",
       "entry_fee": 0.1663,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "seattle-daily-weather",
+      "event_date": "2026-12-06",
+      "question": "Will the highest temperature in Seattle be between 44-45\u00b0F on December 6?",
+      "condition_id": "0x02931d1b29e835416a1c300c760a4cbdf0000b00000000000000000000000400",
+      "temp_str": "between 44-45\u00b0F",
+      "direction": "BUY_NO",
+      "token_id": "1164553098664901013677748530246569989093570847573879907440926416954053362689",
+      "token_yes": "1164553098664901013677748530246569989093570847573879907440926416954053362688",
+      "model_prob_gaussian": 0.4896290044377237,
+      "entry_prob": 0.246,
+      "model_prob": 0.4896,
+      "edge": -0.2644,
+      "net_edge": 0.2551,
+      "size_usd": 5.0,
+      "forecast_temp_c": 6.2,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 6.7,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-06T23:03:08.404032+00:00",
+      "entry_fee": 0.1885,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -151605,5 +151633,5 @@
   "n_lost": 3920,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-06T22:32:30.766316+00:00"
+  "last_updated": "2026-12-06T23:03:08.404735+00:00"
 }
