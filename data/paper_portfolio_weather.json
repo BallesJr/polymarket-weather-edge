@@ -1,5 +1,5 @@
 {
-  "bankroll": 7753.6554999999125,
+  "bankroll": 7748.501799999913,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -477,6 +477,34 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": "metar"
+    },
+    {
+      "series_slug": "nyc-daily-weather",
+      "event_date": "2026-12-06",
+      "question": "Will the highest temperature in New York City be between 54-55\u00b0F on December 6?",
+      "condition_id": "0x02728d4876b4cee36bfdd7e4ccf1809e1d000b00000000000000000000000500",
+      "temp_str": "between 54-55\u00b0F",
+      "direction": "BUY_NO",
+      "token_id": "1107021362403556673415597066236185630155057132700118120059922094510890288385",
+      "token_yes": "1107021362403556673415597066236185630155057132700118120059922094510890288384",
+      "model_prob_gaussian": 0.2905069446213082,
+      "entry_prob": 0.385,
+      "model_prob": 0.2905,
+      "edge": -0.3245,
+      "net_edge": 0.3127,
+      "size_usd": 5.0,
+      "forecast_temp_c": 11.6,
+      "forecast_horizon_days": 0,
+      "data_source": "forecast",
+      "observed_max_c": NaN,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-06T03:32:14.095841+00:00",
+      "entry_fee": 0.1537,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": ""
     }
   ],
   "closed_trades": [
@@ -151213,5 +151241,5 @@
   "n_lost": 3912,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-06T03:03:10.378075+00:00"
+  "last_updated": "2026-12-06T03:32:14.096898+00:00"
 }
