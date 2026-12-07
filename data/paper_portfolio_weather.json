@@ -1,5 +1,5 @@
 {
-  "bankroll": 7788.781299999912,
+  "bankroll": 7804.165899999913,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -113,34 +113,6 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
-    },
-    {
-      "series_slug": "ankara-daily-weather",
-      "event_date": "2026-12-07",
-      "question": "Will the highest temperature in Ankara be 0\u00b0C on December 7?",
-      "condition_id": "0x02c07cc465e47cff0d81f855d305dc90be000b00000000000000000000000400",
-      "temp_str": "0\u00b0C",
-      "direction": "BUY_NO",
-      "token_id": "1244721445031067439062906075321863982304711975216836770527800485892260365313",
-      "token_yes": "1244721445031067439062906075321863982304711975216836770527800485892260365312",
-      "model_prob_gaussian": 0.40591297866539944,
-      "entry_prob": 0.32499999999999996,
-      "model_prob": 0.4059,
-      "edge": -0.2691,
-      "net_edge": 0.2581,
-      "size_usd": 5.0,
-      "forecast_temp_c": -0.5,
-      "forecast_horizon_days": 0,
-      "data_source": "observation",
-      "observed_max_c": -1.0,
-      "source_model": "band_rule",
-      "status": "OPEN",
-      "opened_at": "2026-12-07T00:03:17.798423+00:00",
-      "entry_fee": 0.1688,
-      "closed_at": "",
-      "pnl_usd": 0.0,
-      "resolved_temp": null,
-      "obs_source": "metar"
     },
     {
       "series_slug": "warsaw-daily-weather",
@@ -152270,12 +152242,40 @@
       "pnl_usd": -5.1675,
       "resolved_temp": 29.0,
       "obs_source": "metar"
+    },
+    {
+      "series_slug": "ankara-daily-weather",
+      "event_date": "2026-12-07",
+      "question": "Will the highest temperature in Ankara be 0\u00b0C on December 7?",
+      "condition_id": "0x02c07cc465e47cff0d81f855d305dc90be000b00000000000000000000000400",
+      "temp_str": "0\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1244721445031067439062906075321863982304711975216836770527800485892260365313",
+      "token_yes": "1244721445031067439062906075321863982304711975216836770527800485892260365312",
+      "model_prob_gaussian": 0.40591297866539944,
+      "entry_prob": 0.32499999999999996,
+      "model_prob": 0.4059,
+      "edge": -0.2691,
+      "net_edge": 0.2581,
+      "size_usd": 5.0,
+      "forecast_temp_c": -0.5,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": -1.0,
+      "source_model": "band_rule",
+      "status": "WON",
+      "opened_at": "2026-12-07T00:03:17.798423+00:00",
+      "entry_fee": 0.1688,
+      "closed_at": "2026-12-07T22:01:19.648334+00:00",
+      "pnl_usd": 10.2158,
+      "resolved_temp": 1.0,
+      "obs_source": "metar"
     }
   ],
-  "total_pnl": -2133.5749,
-  "n_won": 1592,
+  "total_pnl": -2123.3591,
+  "n_won": 1593,
   "n_lost": 3936,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-07T21:41:59.559943+00:00"
+  "last_updated": "2026-12-07T22:03:24.486035+00:00"
 }
