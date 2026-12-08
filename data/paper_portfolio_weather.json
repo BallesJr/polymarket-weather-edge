@@ -1,5 +1,5 @@
 {
-  "bankroll": 7796.152099999915,
+  "bankroll": 7791.0008999999145,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -501,6 +501,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-08T08:40:05.668060+00:00",
       "entry_fee": 0.1537,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "mexico-city-daily-weather",
+      "event_date": "2026-12-08",
+      "question": "Will the highest temperature in Mexico City be 24\u00b0C on December 8?",
+      "condition_id": "0x0269b2e9b748c9a251964d3d9e2cfeaee1000b00000000000000000000000700",
+      "temp_str": "24\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1091379450787657768621764431914546070576875293774160803782385475144684406529",
+      "token_yes": "1091379450787657768621764431914546070576875293774160803782385475144684406528",
+      "model_prob_gaussian": 0.40591297866539944,
+      "entry_prob": 0.395,
+      "model_prob": 0.4059,
+      "edge": -0.1991,
+      "net_edge": 0.1872,
+      "size_usd": 5.0,
+      "forecast_temp_c": 23.5,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 11.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-08T09:08:19.972529+00:00",
+      "entry_fee": 0.1512,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -152753,5 +152781,5 @@
   "n_lost": 3944,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-08T08:40:05.668951+00:00"
+  "last_updated": "2026-12-08T09:08:19.973380+00:00"
 }
