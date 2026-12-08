@@ -1,5 +1,5 @@
 {
-  "bankroll": 7793.951799999914,
+  "bankroll": 7788.779299999915,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -445,6 +445,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-08T03:00:59.446664+00:00",
       "entry_fee": 0.1975,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "amsterdam-daily-weather",
+      "event_date": "2026-12-08",
+      "question": "Will the highest temperature in Amsterdam be 7\u00b0C on December 8?",
+      "condition_id": "0x02a4783232b316ff6e194035abad0f3e74000b00000000000000000000000400",
+      "temp_str": "7\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1195218178688423900350301241117510395899855355345579260376445712015695021057",
+      "token_yes": "1195218178688423900350301241117510395899855355345579260376445712015695021056",
+      "model_prob_gaussian": 0.3029362276662376,
+      "entry_prob": 0.31000000000000005,
+      "model_prob": 0.3029,
+      "edge": -0.3871,
+      "net_edge": 0.3764,
+      "size_usd": 5.0,
+      "forecast_temp_c": 7.8,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 7.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-08T03:37:54.432393+00:00",
+      "entry_fee": 0.1725,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -152613,5 +152641,5 @@
   "n_lost": 3943,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-08T03:08:01.535062+00:00"
+  "last_updated": "2026-12-08T03:37:54.433227+00:00"
 }
