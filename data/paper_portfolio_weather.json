@@ -1,5 +1,5 @@
 {
-  "bankroll": 7758.637099999915,
+  "bankroll": 7753.4833999999155,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -585,6 +585,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-10T16:41:42.201612+00:00",
       "entry_fee": 0.1625,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "chicago-daily-weather",
+      "event_date": "2026-12-10",
+      "question": "Will the highest temperature in Chicago be between 42-43\u00b0F on December 10?",
+      "condition_id": "0x0204343079c60e84a30c98dc3fb9d36554000b00000000000000000000000500",
+      "temp_str": "between 42-43\u00b0F",
+      "direction": "BUY_NO",
+      "token_id": "912053283137382543803461182225149338218458327469039659077381061138970576129",
+      "token_yes": "912053283137382543803461182225149338218458327469039659077381061138970576128",
+      "model_prob_gaussian": 0.3386458879413219,
+      "entry_prob": 0.385,
+      "model_prob": 0.3386,
+      "edge": -0.2764,
+      "net_edge": 0.2646,
+      "size_usd": 5.0,
+      "forecast_temp_c": 6.6,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 4.4,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-10T17:13:05.764725+00:00",
+      "entry_fee": 0.1537,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -154517,5 +154545,5 @@
   "n_lost": 3985,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-10T16:41:42.202821+00:00"
+  "last_updated": "2026-12-10T17:13:05.765396+00:00"
 }
