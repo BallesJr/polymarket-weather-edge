@@ -1,5 +1,5 @@
 {
-  "bankroll": 7805.990499999915,
+  "bankroll": 7800.804399999915,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -477,6 +477,34 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
+    },
+    {
+      "series_slug": "london-daily-weather",
+      "event_date": "2026-12-11",
+      "question": "Will the highest temperature in London be 8\u00b0C on December 11?",
+      "condition_id": "0x0234fff4cab42ac2bb9816289d2a08ee32000b00000000000000000000000400",
+      "temp_str": "8\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "998268289427626476290280735843125378588058999276265863557549147001284723713",
+      "token_yes": "998268289427626476290280735843125378588058999276265863557549147001284723712",
+      "model_prob_gaussian": 0.001,
+      "entry_prob": 0.25549999999999995,
+      "model_prob": 0.001,
+      "edge": -0.7435,
+      "net_edge": 0.734,
+      "size_usd": 5.0,
+      "forecast_temp_c": 10.9,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 8.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-11T01:01:50.293792+00:00",
+      "entry_fee": 0.1861,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
     }
   ],
   "closed_trades": [
@@ -154825,5 +154853,5 @@
   "n_lost": 3994,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-11T00:31:57.228227+00:00"
+  "last_updated": "2026-12-11T01:01:50.408868+00:00"
 }
