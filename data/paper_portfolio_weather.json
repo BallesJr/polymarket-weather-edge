@@ -1,5 +1,5 @@
 {
-  "bankroll": 7762.177899999914,
+  "bankroll": 7756.987599999914,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -561,6 +561,34 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": "openmeteo"
+    },
+    {
+      "series_slug": "taipei-daily-weather",
+      "event_date": "2026-12-11",
+      "question": "Will the highest temperature in Taipei be 20\u00b0C on December 11?",
+      "condition_id": "0x02f48c3893861d90bff1f4845b8c97f25e000b00000000000000000000000300",
+      "temp_str": "20\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1336704150754101380291623602790964969170237157631352916408785773424413770497",
+      "token_yes": "1336704150754101380291623602790964969170237157631352916408785773424413770496",
+      "model_prob_gaussian": 0.2665968269423981,
+      "entry_prob": 0.239,
+      "model_prob": 0.2666,
+      "edge": -0.4944,
+      "net_edge": 0.4853,
+      "size_usd": 5.0,
+      "forecast_temp_c": 20.9,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 20.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-11T09:42:52.412873+00:00",
+      "entry_fee": 0.1903,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
     }
   ],
   "closed_trades": [
@@ -155133,5 +155161,5 @@
   "n_lost": 4001,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-11T09:35:19.448783+00:00"
+  "last_updated": "2026-12-11T09:42:52.413940+00:00"
 }
