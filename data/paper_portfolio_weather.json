@@ -1,5 +1,5 @@
 {
-  "bankroll": 7731.7063999999145,
+  "bankroll": 7726.516399999915,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -725,6 +725,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-12T04:01:48.679357+00:00",
       "entry_fee": 0.16,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "qingdao-daily-weather",
+      "event_date": "2026-12-12",
+      "question": "Will the highest temperature in Qingdao be 2\u00b0C on December 12?",
+      "condition_id": "0x022df6b93d397d9249ee0088bcd6fff51e000b00000000000000000000000400",
+      "temp_str": "2\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "985836638720703990386919848911305006813786732854359148309620325788168487937",
+      "token_yes": "985836638720703990386919848911305006813786732854359148309620325788168487936",
+      "model_prob_gaussian": 0.48581413802573964,
+      "entry_prob": 0.24,
+      "model_prob": 0.4858,
+      "edge": -0.2742,
+      "net_edge": 0.2651,
+      "size_usd": 5.0,
+      "forecast_temp_c": 2.1,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 2.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-12T04:37:31.581129+00:00",
+      "entry_fee": 0.19,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -155721,5 +155749,5 @@
   "n_lost": 4011,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-12T04:01:48.680154+00:00"
+  "last_updated": "2026-12-12T04:37:31.581953+00:00"
 }
