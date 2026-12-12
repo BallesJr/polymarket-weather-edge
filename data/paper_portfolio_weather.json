@@ -1,5 +1,5 @@
 {
-  "bankroll": 7747.173899999914,
+  "bankroll": 7742.016399999914,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -645,6 +645,34 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
+    },
+    {
+      "series_slug": "singapore-daily-weather",
+      "event_date": "2026-12-12",
+      "question": "Will the highest temperature in Singapore be 33\u00b0C on December 12?",
+      "condition_id": "0x02481fa73453fb8864e1e5a52130b3fce9000b00000000000000000000000600",
+      "temp_str": "33\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1032057147789207954048865184409401089814508313606367224408920780597492712961",
+      "token_yes": "1032057147789207954048865184409401089814508313606367224408920780597492712960",
+      "model_prob_gaussian": 0.1658363734560715,
+      "entry_prob": 0.37,
+      "model_prob": 0.1658,
+      "edge": -0.4642,
+      "net_edge": 0.4525,
+      "size_usd": 5.0,
+      "forecast_temp_c": 31.8,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 30.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-12T02:31:40.697507+00:00",
+      "entry_fee": 0.1575,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
     }
   ],
   "closed_trades": [
@@ -155637,5 +155665,5 @@
   "n_lost": 4011,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-12T02:02:12.043406+00:00"
+  "last_updated": "2026-12-12T02:31:40.698494+00:00"
 }
