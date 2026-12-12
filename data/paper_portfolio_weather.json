@@ -1,5 +1,5 @@
 {
-  "bankroll": 7752.3250999999145,
+  "bankroll": 7747.173899999914,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -617,6 +617,34 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": "metar"
+    },
+    {
+      "series_slug": "toronto-daily-weather",
+      "event_date": "2026-12-12",
+      "question": "Will the highest temperature in Toronto be 7\u00b0C on December 12?",
+      "condition_id": "0x02173a9f9949fe65a3aedbcaee2c56cbbf000b00000000000000000000000700",
+      "temp_str": "7\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "945667783719289429702837857224412880284071608314962057459660429676788057857",
+      "token_yes": "945667783719289429702837857224412880284071608314962057459660429676788057856",
+      "model_prob_gaussian": 0.157577126155117,
+      "entry_prob": 0.395,
+      "model_prob": 0.1576,
+      "edge": -0.4474,
+      "net_edge": 0.4355,
+      "size_usd": 5.0,
+      "forecast_temp_c": 5.9,
+      "forecast_horizon_days": 0,
+      "data_source": "forecast",
+      "observed_max_c": NaN,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-12T01:37:45.498056+00:00",
+      "entry_fee": 0.1512,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": ""
     }
   ],
   "closed_trades": [
@@ -155609,5 +155637,5 @@
   "n_lost": 4011,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-12T01:02:18.442280+00:00"
+  "last_updated": "2026-12-12T01:37:45.499087+00:00"
 }
