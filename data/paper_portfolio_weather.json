@@ -1,5 +1,5 @@
 {
-  "bankroll": 7736.866399999914,
+  "bankroll": 7731.7063999999145,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -701,6 +701,34 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
+    },
+    {
+      "series_slug": "chengdu-daily-weather",
+      "event_date": "2026-12-12",
+      "question": "Will the highest temperature in Chengdu be 11\u00b0C on December 12?",
+      "condition_id": "0x024d33989410f5462e591532e1dfe26a41000b00000000000000000000000400",
+      "temp_str": "11\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1041029023723243421305132730939258161388845635949762358091517324095628772353",
+      "token_yes": "1041029023723243421305132730939258161388845635949762358091517324095628772352",
+      "model_prob_gaussian": 0.40591297866539944,
+      "entry_prob": 0.36,
+      "model_prob": 0.4059,
+      "edge": -0.2341,
+      "net_edge": 0.2226,
+      "size_usd": 5.0,
+      "forecast_temp_c": 10.5,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 10.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-12T04:01:48.679357+00:00",
+      "entry_fee": 0.16,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
     }
   ],
   "closed_trades": [
@@ -155693,5 +155721,5 @@
   "n_lost": 4011,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-12T03:33:30.262727+00:00"
+  "last_updated": "2026-12-12T04:01:48.680154+00:00"
 }
