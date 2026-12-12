@@ -1,5 +1,5 @@
 {
-  "bankroll": 7726.516399999915,
+  "bankroll": 7716.1726999999155,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -757,6 +757,62 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": "metar"
+    },
+    {
+      "series_slug": "shenzhen-daily-weather",
+      "event_date": "2026-12-12",
+      "question": "Will the highest temperature in Shenzhen be 20\u00b0C on December 12?",
+      "condition_id": "0x025ffce44f47d95c832ed268ca18aa1e1b000b00000000000000000000000300",
+      "temp_str": "20\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1074221563616938654451396640168734800929926930782838418857987760963543106305",
+      "token_yes": "1074221563616938654451396640168734800929926930782838418857987760963543106304",
+      "model_prob_gaussian": 0.0012287532363724437,
+      "entry_prob": 0.24,
+      "model_prob": 0.0012,
+      "edge": -0.7588,
+      "net_edge": 0.7497,
+      "size_usd": 5.0,
+      "forecast_temp_c": 22.8,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 20.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-12T05:41:02.066756+00:00",
+      "entry_fee": 0.19,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "chicago-daily-weather",
+      "event_date": "2026-12-12",
+      "question": "Will the highest temperature in Chicago be between 56-57\u00b0F on December 12?",
+      "condition_id": "0x02662cb6f70b1527c2e01a5ac6b5b2535e000b00000000000000000000000600",
+      "temp_str": "between 56-57\u00b0F",
+      "direction": "BUY_NO",
+      "token_id": "1085152707340175359537720930833172205820868193377534011615504594776350524929",
+      "token_yes": "1085152707340175359537720930833172205820868193377534011615504594776350524928",
+      "model_prob_gaussian": 0.6516128676978437,
+      "entry_prob": 0.385,
+      "model_prob": 0.6516,
+      "edge": 0.0366,
+      "net_edge": 0.0248,
+      "size_usd": 5.0,
+      "forecast_temp_c": 13.7,
+      "forecast_horizon_days": 0,
+      "data_source": "forecast",
+      "observed_max_c": NaN,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-12T05:41:02.242297+00:00",
+      "entry_fee": 0.1537,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": ""
     }
   ],
   "closed_trades": [
@@ -155749,5 +155805,5 @@
   "n_lost": 4011,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-12T05:11:46.257902+00:00"
+  "last_updated": "2026-12-12T05:41:02.243016+00:00"
 }
