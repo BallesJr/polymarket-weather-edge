@@ -1,5 +1,5 @@
 {
-  "bankroll": 7774.636899999917,
+  "bankroll": 7769.461899999917,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -473,6 +473,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-13T00:09:52.918860+00:00",
       "entry_fee": 0.165,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "tel-aviv-daily-weather",
+      "event_date": "2026-12-13",
+      "question": "Will the highest temperature in Tel Aviv be 19\u00b0C on December 13?",
+      "condition_id": "0x022fb6a36c7cb777cf6053c76f0e78a260000b00000000000000000000000700",
+      "temp_str": "19\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "988928032942572431603853966175726925827002883155326924240495734236184053505",
+      "token_yes": "988928032942572431603853966175726925827002883155326924240495734236184053504",
+      "model_prob_gaussian": 0.3029362276662373,
+      "entry_prob": 0.30000000000000004,
+      "model_prob": 0.3029,
+      "edge": -0.3971,
+      "net_edge": 0.3866,
+      "size_usd": 5.0,
+      "forecast_temp_c": 18.2,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 13.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-13T00:32:33.456968+00:00",
+      "entry_fee": 0.175,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -156169,5 +156197,5 @@
   "n_lost": 4028,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-13T00:09:53.026472+00:00"
+  "last_updated": "2026-12-13T00:32:33.647838+00:00"
 }
