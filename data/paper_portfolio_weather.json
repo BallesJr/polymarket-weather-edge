@@ -1,5 +1,5 @@
 {
-  "bankroll": 7676.594899999917,
+  "bankroll": 7671.4398999999175,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -673,6 +673,34 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
+    },
+    {
+      "series_slug": "manila-daily-weather",
+      "event_date": "2026-12-15",
+      "question": "Will the highest temperature in Manila be 32\u00b0C on December 15?",
+      "condition_id": "0x025bbe077c3d9f3bf169d4a863cfe8252e000b00000000000000000000000500",
+      "temp_str": "32\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1066720313670956618730538041468355751197958837744314958205680597778663736577",
+      "token_yes": "1066720313670956618730538041468355751197958837744314958205680597778663736576",
+      "model_prob_gaussian": 0.48581413802573964,
+      "entry_prob": 0.38,
+      "model_prob": 0.4858,
+      "edge": -0.1342,
+      "net_edge": 0.1224,
+      "size_usd": 5.0,
+      "forecast_temp_c": 31.9,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 31.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-15T03:08:44.735345+00:00",
+      "entry_fee": 0.155,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
     }
   ],
   "closed_trades": [
@@ -157737,5 +157765,5 @@
   "n_lost": 4064,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-15T02:35:36.467596+00:00"
+  "last_updated": "2026-12-15T03:08:44.736516+00:00"
 }
