@@ -1,5 +1,5 @@
 {
-  "bankroll": 7666.249899999918,
+  "bankroll": 7661.092399999918,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -725,6 +725,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-15T04:08:00.387949+00:00",
       "entry_fee": 0.19,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "busan-daily-weather",
+      "event_date": "2026-12-15",
+      "question": "Will the highest temperature in Busan be 10\u00b0C on December 15?",
+      "condition_id": "0x02dbe845543dcc01dc25ed131585c03946000b00000000000000000000000500",
+      "temp_str": "10\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1293168278613428660812320712502955588476407908291916217171861680960604996865",
+      "token_yes": "1293168278613428660812320712502955588476407908291916217171861680960604996864",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.37,
+      "model_prob": 0.4895,
+      "edge": -0.1405,
+      "net_edge": 0.1288,
+      "size_usd": 5.0,
+      "forecast_temp_c": 9.6,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 10.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-15T04:35:38.378780+00:00",
+      "entry_fee": 0.1575,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -157793,5 +157821,5 @@
   "n_lost": 4064,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-15T04:08:00.389183+00:00"
+  "last_updated": "2026-12-15T04:35:38.379625+00:00"
 }
