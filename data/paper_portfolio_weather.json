@@ -1,5 +1,5 @@
 {
-  "bankroll": 7640.456099999917,
+  "bankroll": 7635.254799999917,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -697,6 +697,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-15T10:38:04.126929+00:00",
       "entry_fee": 0.1625,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "miami-daily-weather",
+      "event_date": "2026-12-15",
+      "question": "Will the highest temperature in Miami be between 78-79\u00b0F on December 15?",
+      "condition_id": "0x0254df8187231f0fa761c2608ed3f1d752000b00000000000000000000000300",
+      "temp_str": "between 78-79\u00b0F",
+      "direction": "BUY_NO",
+      "token_id": "1054583432107978872060647154178587694137024088816456190935358589826540503809",
+      "token_yes": "1054583432107978872060647154178587694137024088816456190935358589826540503808",
+      "model_prob_gaussian": 0.3755318677471432,
+      "entry_prob": 0.19499999999999995,
+      "model_prob": 0.3755,
+      "edge": -0.4295,
+      "net_edge": 0.4217,
+      "size_usd": 5.0,
+      "forecast_temp_c": 26.5,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 26.1,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-15T14:07:55.646880+00:00",
+      "entry_fee": 0.2013,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -157933,5 +157961,5 @@
   "n_lost": 4070,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-15T13:38:31.432760+00:00"
+  "last_updated": "2026-12-15T14:07:55.647802+00:00"
 }
