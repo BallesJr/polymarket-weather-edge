@@ -1,5 +1,5 @@
 {
-  "bankroll": 7707.688499999916,
+  "bankroll": 7702.520999999916,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -501,6 +501,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-16T02:10:10.246805+00:00",
       "entry_fee": 0.1812,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "wuhan-daily-weather",
+      "event_date": "2026-12-16",
+      "question": "Will the highest temperature in Wuhan be 1\u00b0C on December 16?",
+      "condition_id": "0x02f87a4c485ce1ebaf50c12277bde3d9d5000b00000000000000000000000600",
+      "temp_str": "1\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1343647838862521888146091057750976963311509743833215248893371775867630388737",
+      "token_yes": "1343647838862521888146091057750976963311509743833215248893371775867630388736",
+      "model_prob_gaussian": 0.2665968269423975,
+      "entry_prob": 0.32999999999999996,
+      "model_prob": 0.2666,
+      "edge": -0.4034,
+      "net_edge": 0.3923,
+      "size_usd": 5.0,
+      "forecast_temp_c": 0.1,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 0.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-16T02:33:28.258169+00:00",
+      "entry_fee": 0.1675,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -158213,5 +158241,5 @@
   "n_lost": 4080,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-16T02:10:10.247583+00:00"
+  "last_updated": "2026-12-16T02:33:28.380083+00:00"
 }
