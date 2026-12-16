@@ -1,5 +1,5 @@
 {
-  "bankroll": 7685.762799999916,
+  "bankroll": 7718.020899999916,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -29,34 +29,6 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
-    },
-    {
-      "series_slug": "london-daily-weather",
-      "event_date": "2026-12-15",
-      "question": "Will the highest temperature in London be 14\u00b0C on December 15?",
-      "condition_id": "0x02f5b77cad1454b96d5b963e466edbb454000b00000000000000000000000700",
-      "temp_str": "14\u00b0C",
-      "direction": "BUY_NO",
-      "token_id": "1338769608879476465534973942101598780127496764103682296059016841046746203905",
-      "token_yes": "1338769608879476465534973942101598780127496764103682296059016841046746203904",
-      "model_prob_gaussian": 0.4750317433975593,
-      "entry_prob": 0.15500000000000003,
-      "model_prob": 0.475,
-      "edge": -0.37,
-      "net_edge": 0.3635,
-      "size_usd": 5.0,
-      "forecast_temp_c": 14.2,
-      "forecast_horizon_days": 0,
-      "data_source": "observation",
-      "observed_max_c": 12.5,
-      "source_model": "band_rule",
-      "status": "OPEN",
-      "opened_at": "2026-12-15T00:02:25.275211+00:00",
-      "entry_fee": 0.2112,
-      "closed_at": "",
-      "pnl_usd": 0.0,
-      "resolved_temp": null,
-      "obs_source": "openmeteo"
     },
     {
       "series_slug": "houston-daily-weather",
@@ -158150,12 +158122,40 @@
       "pnl_usd": -5.2112,
       "resolved_temp": 12.0,
       "obs_source": "metar"
+    },
+    {
+      "series_slug": "london-daily-weather",
+      "event_date": "2026-12-15",
+      "question": "Will the highest temperature in London be 14\u00b0C on December 15?",
+      "condition_id": "0x02f5b77cad1454b96d5b963e466edbb454000b00000000000000000000000700",
+      "temp_str": "14\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1338769608879476465534973942101598780127496764103682296059016841046746203905",
+      "token_yes": "1338769608879476465534973942101598780127496764103682296059016841046746203904",
+      "model_prob_gaussian": 0.4750317433975593,
+      "entry_prob": 0.15500000000000003,
+      "model_prob": 0.475,
+      "edge": -0.37,
+      "net_edge": 0.3635,
+      "size_usd": 5.0,
+      "forecast_temp_c": 14.2,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 12.5,
+      "source_model": "band_rule",
+      "status": "WON",
+      "opened_at": "2026-12-15T00:02:25.275211+00:00",
+      "entry_fee": 0.2112,
+      "closed_at": "2026-12-16T01:01:13.188776+00:00",
+      "pnl_usd": 27.0469,
+      "resolved_temp": 15.0,
+      "obs_source": "openmeteo"
     }
   ],
-  "total_pnl": -2226.2721,
-  "n_won": 1656,
+  "total_pnl": -2199.2252,
+  "n_won": 1657,
   "n_lost": 4080,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-16T00:35:35.385931+00:00"
+  "last_updated": "2026-12-16T01:09:16.618522+00:00"
 }
