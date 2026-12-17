@@ -1,5 +1,5 @@
 {
-  "bankroll": 7623.266299999916,
+  "bankroll": 7618.063799999915,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -669,6 +669,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-17T10:37:09.758500+00:00",
       "entry_fee": 0.15,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "madrid-daily-weather",
+      "event_date": "2026-12-17",
+      "question": "Will the highest temperature in Madrid be 11\u00b0C on December 17?",
+      "condition_id": "0x022d365fef8a67e432244e644c31fccf94000b00000000000000000000000800",
+      "temp_str": "11\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "984509095805794704373176129024667220612533374860074701576230887947151345665",
+      "token_yes": "984509095805794704373176129024667220612533374860074701576230887947151345664",
+      "model_prob_gaussian": 0.37378586717787243,
+      "entry_prob": 0.18999999999999995,
+      "model_prob": 0.3738,
+      "edge": -0.4362,
+      "net_edge": 0.4285,
+      "size_usd": 5.0,
+      "forecast_temp_c": 11.6,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 11.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-17T14:10:07.736128+00:00",
+      "entry_fee": 0.2025,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -159333,5 +159361,5 @@
   "n_lost": 4106,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-17T13:39:30.659268+00:00"
+  "last_updated": "2026-12-17T14:10:07.737077+00:00"
 }
