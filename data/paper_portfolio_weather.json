@@ -1,5 +1,5 @@
 {
-  "bankroll": 7664.266699999915,
+  "bankroll": 7677.599999999915,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -113,34 +113,6 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
-    },
-    {
-      "series_slug": "lucknow-daily-weather",
-      "event_date": "2026-12-17",
-      "question": "Will the highest temperature in Lucknow be 21\u00b0C on December 17?",
-      "condition_id": "0x023dff51ae8786f6e16fdf6d526e3f9a2d000b00000000000000000000000500",
-      "temp_str": "21\u00b0C",
-      "direction": "BUY_NO",
-      "token_id": "1014165515572217262350046726791355828459975223784842505235423690017090831617",
-      "token_yes": "1014165515572217262350046726791355828459975223784842505235423690017090831616",
-      "model_prob_gaussian": 0.43422227712680417,
-      "entry_prob": 0.375,
-      "model_prob": 0.4342,
-      "edge": -0.1908,
-      "net_edge": 0.1791,
-      "size_usd": 5.0,
-      "forecast_temp_c": 20.6,
-      "forecast_horizon_days": 0,
-      "data_source": "observation",
-      "observed_max_c": 12.0,
-      "source_model": "band_rule",
-      "status": "OPEN",
-      "opened_at": "2026-12-17T00:15:52.045463+00:00",
-      "entry_fee": 0.1562,
-      "closed_at": "",
-      "pnl_usd": 0.0,
-      "resolved_temp": null,
-      "obs_source": "metar"
     },
     {
       "series_slug": "warsaw-daily-weather",
@@ -159438,12 +159410,40 @@
       "pnl_usd": -5.1625,
       "resolved_temp": 3.0,
       "obs_source": "metar"
+    },
+    {
+      "series_slug": "lucknow-daily-weather",
+      "event_date": "2026-12-17",
+      "question": "Will the highest temperature in Lucknow be 21\u00b0C on December 17?",
+      "condition_id": "0x023dff51ae8786f6e16fdf6d526e3f9a2d000b00000000000000000000000500",
+      "temp_str": "21\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1014165515572217262350046726791355828459975223784842505235423690017090831617",
+      "token_yes": "1014165515572217262350046726791355828459975223784842505235423690017090831616",
+      "model_prob_gaussian": 0.43422227712680417,
+      "entry_prob": 0.375,
+      "model_prob": 0.4342,
+      "edge": -0.1908,
+      "net_edge": 0.1791,
+      "size_usd": 5.0,
+      "forecast_temp_c": 20.6,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 12.0,
+      "source_model": "band_rule",
+      "status": "WON",
+      "opened_at": "2026-12-17T00:15:52.045463+00:00",
+      "entry_fee": 0.1562,
+      "closed_at": "2026-12-17T19:01:19.420413+00:00",
+      "pnl_usd": 8.1771,
+      "resolved_temp": 17.0,
+      "obs_source": "metar"
     }
   ],
-  "total_pnl": -2237.4582,
-  "n_won": 1669,
+  "total_pnl": -2229.2811,
+  "n_won": 1670,
   "n_lost": 4111,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-17T18:39:06.842728+00:00"
+  "last_updated": "2026-12-17T19:06:50.938688+00:00"
 }
