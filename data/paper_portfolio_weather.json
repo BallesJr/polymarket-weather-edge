@@ -1,5 +1,5 @@
 {
-  "bankroll": 7601.872499999915,
+  "bankroll": 7596.707499999915,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -641,6 +641,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-18T13:36:50.934634+00:00",
       "entry_fee": 0.1737,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "warsaw-daily-weather",
+      "event_date": "2026-12-18",
+      "question": "Will the highest temperature in Warsaw be 4\u00b0C on December 18?",
+      "condition_id": "0x02e88e57d980c293d898b34b716885d0a3000b00000000000000000000000600",
+      "temp_str": "4\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1315516632597458355310111043650022311090104044264658807018424087765338555905",
+      "token_yes": "1315516632597458355310111043650022311090104044264658807018424087765338555904",
+      "model_prob_gaussian": 0.47503174339755916,
+      "entry_prob": 0.33999999999999997,
+      "model_prob": 0.475,
+      "edge": -0.185,
+      "net_edge": 0.1738,
+      "size_usd": 5.0,
+      "forecast_temp_c": 4.2,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 2.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-18T14:38:40.182008+00:00",
+      "entry_fee": 0.165,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -160145,5 +160173,5 @@
   "n_lost": 4127,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-18T14:02:31.589286+00:00"
+  "last_updated": "2026-12-18T14:38:40.182962+00:00"
 }
