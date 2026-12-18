@@ -1,5 +1,5 @@
 {
-  "bankroll": 7597.3466999999155,
+  "bankroll": 7587.021199999916,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -701,6 +701,62 @@
       "pnl_usd": 0.0,
       "resolved_temp": null,
       "obs_source": ""
+    },
+    {
+      "series_slug": "manila-daily-weather",
+      "event_date": "2026-12-18",
+      "question": "Will the highest temperature in Manila be 30\u00b0C on December 18?",
+      "condition_id": "0x020806b90c02a6153af5546f70665d6d74000b00000000000000000000000300",
+      "temp_str": "30\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "918806873017811154915885392114046684265727011006839473897021499486605673217",
+      "token_yes": "918806873017811154915885392114046684265727011006839473897021499486605673216",
+      "model_prob_gaussian": 0.01730828719736531,
+      "entry_prob": 0.368,
+      "model_prob": 0.0173,
+      "edge": -0.6147,
+      "net_edge": 0.6031,
+      "size_usd": 5.0,
+      "forecast_temp_c": 32.1,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 30.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-18T05:58:02.311335+00:00",
+      "entry_fee": 0.158,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "toronto-daily-weather",
+      "event_date": "2026-12-18",
+      "question": "Will the highest temperature in Toronto be 4\u00b0C on December 18?",
+      "condition_id": "0x02ed1d0fa2487e362c0c13c9ee222605c2000b00000000000000000000000700",
+      "temp_str": "4\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1323569023652679943042472289749197366754570122714799617529298802517536147201",
+      "token_yes": "1323569023652679943042472289749197366754570122714799617529298802517536147200",
+      "model_prob_gaussian": 0.3029362276662376,
+      "entry_prob": 0.32999999999999996,
+      "model_prob": 0.3029,
+      "edge": -0.3671,
+      "net_edge": 0.356,
+      "size_usd": 5.0,
+      "forecast_temp_c": 3.2,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 3.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-18T05:58:02.552708+00:00",
+      "entry_fee": 0.1675,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
     }
   ],
   "closed_trades": [
@@ -159949,5 +160005,5 @@
   "n_lost": 4121,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-18T05:38:48.282913+00:00"
+  "last_updated": "2026-12-18T05:58:02.856654+00:00"
 }
