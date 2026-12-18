@@ -1,5 +1,5 @@
 {
-  "bankroll": 7612.253699999916,
+  "bankroll": 7607.046199999915,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -585,6 +585,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-18T08:36:59.275773+00:00",
       "entry_fee": 0.1664,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "ankara-daily-weather",
+      "event_date": "2026-12-18",
+      "question": "Will the highest temperature in Ankara be 4\u00b0C on December 18?",
+      "condition_id": "0x022d98c7dab4ea85ae800b8d9be6299790000b00000000000000000000000500",
+      "temp_str": "4\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "985188268588163151711446184384925739703582149236965311780852797520083944705",
+      "token_yes": "985188268588163151711446184384925739703582149236965311780852797520083944704",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.17000000000000004,
+      "model_prob": 0.4895,
+      "edge": -0.3405,
+      "net_edge": 0.3334,
+      "size_usd": 5.0,
+      "forecast_temp_c": 2.8,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 4.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-18T12:02:04.422222+00:00",
+      "entry_fee": 0.2075,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -160089,5 +160117,5 @@
   "n_lost": 4127,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-18T11:40:47.820180+00:00"
+  "last_updated": "2026-12-18T12:02:04.423020+00:00"
 }
