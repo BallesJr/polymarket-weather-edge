@@ -1,5 +1,5 @@
 {
-  "bankroll": 7637.510199999911,
+  "bankroll": 7632.327799999911,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -333,6 +333,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-20T10:31:32.871517+00:00",
       "entry_fee": 0.1512,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "munich-daily-weather",
+      "event_date": "2026-12-20",
+      "question": "Will the highest temperature in Munich be 4\u00b0C on December 20?",
+      "condition_id": "0x022b0e26a35c894ea88fa50488905844b9000b00000000000000000000000300",
+      "temp_str": "4\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "980697787082802513588380842598823874030470820449680883139609183720155644673",
+      "token_yes": "980697787082802513588380842598823874030470820449680883139609183720155644672",
+      "model_prob_gaussian": 0.47503174339755916,
+      "entry_prob": 0.27049999999999996,
+      "model_prob": 0.475,
+      "edge": -0.2545,
+      "net_edge": 0.2446,
+      "size_usd": 5.0,
+      "forecast_temp_c": 4.2,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 4.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-20T12:09:57.134888+00:00",
+      "entry_fee": 0.1824,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -161041,5 +161069,5 @@
   "n_lost": 4158,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-20T11:39:41.033075+00:00"
+  "last_updated": "2026-12-20T12:09:57.135641+00:00"
 }
