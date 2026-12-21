@@ -1,5 +1,5 @@
 {
-  "bankroll": 7636.144799999911,
+  "bankroll": 7630.954199999911,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -389,6 +389,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-21T06:42:20.012077+00:00",
       "entry_fee": 0.1588,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "guangzhou-daily-weather",
+      "event_date": "2026-12-21",
+      "question": "Will the highest temperature in Guangzhou be 11\u00b0C on December 21?",
+      "condition_id": "0x02de36fdd13ab1ea2bae53063377e7526f000b00000000000000000000000200",
+      "temp_str": "11\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1297245282750982250226833206527147045732840418114053472548788541964188385793",
+      "token_yes": "1297245282750982250226833206527147045732840418114053472548788541964188385792",
+      "model_prob_gaussian": 0.001,
+      "entry_prob": 0.23750000000000004,
+      "model_prob": 0.001,
+      "edge": -0.7615,
+      "net_edge": 0.7524,
+      "size_usd": 5.0,
+      "forecast_temp_c": 14.0,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 11.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-21T07:39:23.186898+00:00",
+      "entry_fee": 0.1906,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -161489,5 +161517,5 @@
   "n_lost": 4167,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-21T07:09:28.358231+00:00"
+  "last_updated": "2026-12-21T07:39:23.187786+00:00"
 }
