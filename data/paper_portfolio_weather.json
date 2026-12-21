@@ -1,5 +1,5 @@
 {
-  "bankroll": 7682.746499999912,
+  "bankroll": 7677.590299999912,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -193,6 +193,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-21T00:12:10.954986+00:00",
       "entry_fee": 0.15,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "london-daily-weather",
+      "event_date": "2026-12-21",
+      "question": "Will the highest temperature in London be 9\u00b0C on December 21?",
+      "condition_id": "0x02b19ba7da03bd3efecee4983dd10ba331000b00000000000000000000000600",
+      "temp_str": "9\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1218431923586770573508798507972421929601567680786448007114469544569362974209",
+      "token_yes": "1218431923586770573508798507972421929601567680786448007114469544569362974208",
+      "model_prob_gaussian": 0.48581413802573975,
+      "entry_prob": 0.375,
+      "model_prob": 0.4858,
+      "edge": -0.1392,
+      "net_edge": 0.1275,
+      "size_usd": 5.0,
+      "forecast_temp_c": 9.1,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 7.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-21T00:38:56.425576+00:00",
+      "entry_fee": 0.1562,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -161237,5 +161265,5 @@
   "n_lost": 4165,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-21T00:12:10.955738+00:00"
+  "last_updated": "2026-12-21T00:38:56.426272+00:00"
 }
