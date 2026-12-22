@@ -1,5 +1,5 @@
 {
-  "bankroll": 7668.482599999911,
+  "bankroll": 7663.304399999911,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -193,6 +193,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-22T01:02:38.397517+00:00",
       "entry_fee": 0.155,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "wellington-daily-weather",
+      "event_date": "2026-12-22",
+      "question": "Will the highest temperature in Wellington be 18\u00b0C on December 22?",
+      "condition_id": "0x0287d1ef8803308e460a37ecb849000cfc000b00000000000000000000000700",
+      "temp_str": "18\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1144598973649131159508591163655211438233735572169425220393430172681300346625",
+      "token_yes": "1144598973649131159508591163655211438233735572169425220393430172681300346624",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.28700000000000003,
+      "model_prob": 0.4895,
+      "edge": -0.2235,
+      "net_edge": 0.2133,
+      "size_usd": 5.0,
+      "forecast_temp_c": 15.8,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 18.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-22T01:31:47.579396+00:00",
+      "entry_fee": 0.1782,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -161769,5 +161797,5 @@
   "n_lost": 4179,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-22T01:21:23.276164+00:00"
+  "last_updated": "2026-12-22T01:31:47.580183+00:00"
 }
