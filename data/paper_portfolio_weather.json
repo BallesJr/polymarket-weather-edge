@@ -1,5 +1,5 @@
 {
-  "bankroll": 7582.15489999991,
+  "bankroll": 7576.9669999999105,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -473,6 +473,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-24T06:41:28.904017+00:00",
       "entry_fee": 0.21,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "kuala-lumpur-daily-weather",
+      "event_date": "2026-12-24",
+      "question": "Will the highest temperature in Kuala Lumpur be 30\u00b0C on December 24?",
+      "condition_id": "0x02976c9ab5941bb8b8859fcac4bb618a99000b00000000000000000000000300",
+      "temp_str": "30\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1172169163507761940069412821917343430570848926620691101560404998451112182529",
+      "token_yes": "1172169163507761940069412821917343430570848926620691101560404998451112182528",
+      "model_prob_gaussian": 0.4342222771268042,
+      "entry_prob": 0.24850000000000005,
+      "model_prob": 0.4342,
+      "edge": -0.3173,
+      "net_edge": 0.308,
+      "size_usd": 5.0,
+      "forecast_temp_c": 30.4,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 30.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-24T08:11:04.602834+00:00",
+      "entry_fee": 0.1879,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -163113,5 +163141,5 @@
   "n_lost": 4207,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-24T07:38:22.091989+00:00"
+  "last_updated": "2026-12-24T08:11:04.603595+00:00"
 }
