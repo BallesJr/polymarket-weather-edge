@@ -1,5 +1,5 @@
 {
-  "bankroll": 7587.36489999991,
+  "bankroll": 7582.15489999991,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -445,6 +445,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-24T05:33:36.905191+00:00",
       "entry_fee": 0.1737,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "chongqing-daily-weather",
+      "event_date": "2026-12-24",
+      "question": "Will the highest temperature in Chongqing be 10\u00b0C on December 24?",
+      "condition_id": "0x027ba7062afc6d7f875c486800b5f17a3c000b00000000000000000000000600",
+      "temp_str": "10\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1123100644060827070290146039248361176289516986611047439574580195162520028673",
+      "token_yes": "1123100644060827070290146039248361176289516986611047439574580195162520028672",
+      "model_prob_gaussian": 0.11192472259997897,
+      "entry_prob": 0.16000000000000003,
+      "model_prob": 0.1119,
+      "edge": -0.7281,
+      "net_edge": 0.7214,
+      "size_usd": 5.0,
+      "forecast_temp_c": 11.4,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 10.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-24T06:41:28.904017+00:00",
+      "entry_fee": 0.21,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -163085,5 +163113,5 @@
   "n_lost": 4207,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-24T06:13:14.705479+00:00"
+  "last_updated": "2026-12-24T06:41:29.139393+00:00"
 }
