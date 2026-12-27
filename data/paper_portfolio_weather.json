@@ -1,5 +1,5 @@
 {
-  "bankroll": 7605.745599999911,
+  "bankroll": 7600.586799999911,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -417,6 +417,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-27T08:37:54.304439+00:00",
       "entry_fee": 0.1575,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "jeddah-daily-weather",
+      "event_date": "2026-12-27",
+      "question": "Will the highest temperature in Jeddah be 31\u00b0C on December 27?",
+      "condition_id": "0x02281d90e7651b910923a7343810975839000b00000000000000000000000400",
+      "temp_str": "31\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "975503637002777809212057714286387259769985092992321314509496853800782136321",
+      "token_yes": "975503637002777809212057714286387259769985092992321314509496853800782136320",
+      "model_prob_gaussian": 0.19726114779632992,
+      "entry_prob": 0.365,
+      "model_prob": 0.1973,
+      "edge": -0.4377,
+      "net_edge": 0.4261,
+      "size_usd": 5.0,
+      "forecast_temp_c": 32.1,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 31.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-27T10:31:33.742599+00:00",
+      "entry_fee": 0.1588,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -165269,5 +165297,5 @@
   "n_lost": 4261,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-27T10:03:41.130483+00:00"
+  "last_updated": "2026-12-27T10:31:33.915924+00:00"
 }
