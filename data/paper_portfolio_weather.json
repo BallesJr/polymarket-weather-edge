@@ -1,5 +1,5 @@
 {
-  "bankroll": 7559.920299999911,
+  "bankroll": 7554.770299999911,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -305,6 +305,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-28T02:10:23.307484+00:00",
       "entry_fee": 0.1588,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "shanghai-daily-weather",
+      "event_date": "2026-12-28",
+      "question": "Will the highest temperature in Shanghai be 11\u00b0C on December 28?",
+      "condition_id": "0x02a3ed5b0e6cbb4abdcf071c002dc44095000b00000000000000000000000600",
+      "temp_str": "11\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1194259937483847169775943028116542914804360311011560529506506751389552608769",
+      "token_yes": "1194259937483847169775943028116542914804360311011560529506506751389552608768",
+      "model_prob_gaussian": 0.2665968269423974,
+      "entry_prob": 0.4,
+      "model_prob": 0.2666,
+      "edge": -0.3334,
+      "net_edge": 0.3214,
+      "size_usd": 5.0,
+      "forecast_temp_c": 10.1,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 7.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-28T03:02:39.235724+00:00",
+      "entry_fee": 0.15,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -165689,5 +165717,5 @@
   "n_lost": 4278,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-28T02:39:22.786570+00:00"
+  "last_updated": "2026-12-28T03:02:39.424028+00:00"
 }
