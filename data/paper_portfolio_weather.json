@@ -1,5 +1,5 @@
 {
-  "bankroll": 7534.398299999909,
+  "bankroll": 7529.240799999909,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -361,6 +361,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-29T02:33:59.569954+00:00",
       "entry_fee": 0.1562,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "beijing-daily-weather",
+      "event_date": "2026-12-29",
+      "question": "Will the highest temperature in Beijing be 6\u00b0C on December 29?",
+      "condition_id": "0x02786c65378fe3ef17449e19cc2daac304000b00000000000000000000000700",
+      "temp_str": "6\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1117395462351374764829076785681703810150152592073824485846515935032417191681",
+      "token_yes": "1117395462351374764829076785681703810150152592073824485846515935032417191680",
+      "model_prob_gaussian": 0.008808509252227315,
+      "entry_prob": 0.37,
+      "model_prob": 0.0088,
+      "edge": -0.6212,
+      "net_edge": 0.6095,
+      "size_usd": 5.0,
+      "forecast_temp_c": 3.7,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 3.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-29T03:09:28.739683+00:00",
+      "entry_fee": 0.1575,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -166389,5 +166417,5 @@
   "n_lost": 4294,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-29T02:33:59.570904+00:00"
+  "last_updated": "2026-12-29T03:09:28.740709+00:00"
 }
