@@ -1,5 +1,5 @@
 {
-  "bankroll": 7519.442099999907,
+  "bankroll": 7514.289599999907,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -333,6 +333,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-30T02:36:30.500235+00:00",
       "entry_fee": 0.1537,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "istanbul-daily-weather",
+      "event_date": "2026-12-30",
+      "question": "Will the highest temperature in Istanbul be 12\u00b0C on December 30?",
+      "condition_id": "0x02785c5c8412918e2f072d9a74ef657a46000b00000000000000000000000700",
+      "temp_str": "12\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1117284799827798175299431352955714155190174116651562666611021950185845556993",
+      "token_yes": "1117284799827798175299431352955714155190174116651562666611021950185845556992",
+      "model_prob_gaussian": 0.11192472259997888,
+      "entry_prob": 0.39,
+      "model_prob": 0.1119,
+      "edge": -0.4981,
+      "net_edge": 0.4862,
+      "size_usd": 5.0,
+      "forecast_temp_c": 10.6,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 8.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-30T03:10:25.950862+00:00",
+      "entry_fee": 0.1525,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -167089,5 +167117,5 @@
   "n_lost": 4312,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-30T02:36:30.501026+00:00"
+  "last_updated": "2026-12-30T03:10:25.951909+00:00"
 }
