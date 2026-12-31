@@ -1,5 +1,5 @@
 {
-  "bankroll": 7506.559099999904,
+  "bankroll": 7501.405399999904,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -389,6 +389,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-31T03:31:52.387626+00:00",
       "entry_fee": 0.1588,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "tokyo-daily-weather",
+      "event_date": "2026-12-31",
+      "question": "Will the highest temperature in Tokyo be 8\u00b0C on December 31?",
+      "condition_id": "0x024dda204bf4de16c2897ba50a0a87ee53000b00000000000000000000000300",
+      "temp_str": "8\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1042178372575516598101177092208524879562778149769390606995651359501459653377",
+      "token_yes": "1042178372575516598101177092208524879562778149769390606995651359501459653376",
+      "model_prob_gaussian": 0.37378586717787243,
+      "entry_prob": 0.385,
+      "model_prob": 0.3738,
+      "edge": -0.2412,
+      "net_edge": 0.2294,
+      "size_usd": 5.0,
+      "forecast_temp_c": 8.6,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 8.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-31T04:02:07.463921+00:00",
+      "entry_fee": 0.1537,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -167901,5 +167929,5 @@
   "n_lost": 4330,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-31T03:31:52.388437+00:00"
+  "last_updated": "2026-12-31T04:02:07.464687+00:00"
 }
