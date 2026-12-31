@@ -1,5 +1,5 @@
 {
-  "bankroll": 7499.251799999905,
+  "bankroll": 7494.076799999905,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -305,6 +305,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-31T00:45:22.629687+00:00",
       "entry_fee": 0.17,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "seoul-daily-weather",
+      "event_date": "2026-12-31",
+      "question": "Will the highest temperature in Seoul (Incheon) be 2\u00b0C on December 31?",
+      "condition_id": "0x0292feda37fb0134b31d74ab66f0f703ef000b00000000000000000000000300",
+      "temp_str": "2\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1164344295360068521389067395980356849905759028277406811308855187950551433985",
+      "token_yes": "1164344295360068521389067395980356849905759028277406811308855187950551433984",
+      "model_prob_gaussian": 0.001,
+      "entry_prob": 0.30000000000000004,
+      "model_prob": 0.001,
+      "edge": -0.699,
+      "net_edge": 0.6885,
+      "size_usd": 5.0,
+      "forecast_temp_c": 5.4,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 2.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-31T02:10:11.588694+00:00",
+      "entry_fee": 0.175,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -167761,5 +167789,5 @@
   "n_lost": 4330,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-31T01:38:48.944212+00:00"
+  "last_updated": "2026-12-31T02:10:11.589733+00:00"
 }
