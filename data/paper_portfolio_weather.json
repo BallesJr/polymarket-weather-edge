@@ -1,5 +1,5 @@
 {
-  "bankroll": 7501.405399999904,
+  "bankroll": 7496.245399999904,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -417,6 +417,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-31T04:02:07.463921+00:00",
       "entry_fee": 0.1537,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "manila-daily-weather",
+      "event_date": "2026-12-31",
+      "question": "Will the highest temperature in Manila be 33\u00b0C on December 31?",
+      "condition_id": "0x0281d3a81c29bf2200ba7522c5bb23d37d000b00000000000000000000000600",
+      "temp_str": "33\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1134009769239074972567443081664761039287783438845219537480540585835974624769",
+      "token_yes": "1134009769239074972567443081664761039287783438845219537480540585835974624768",
+      "model_prob_gaussian": 0.08984282819068778,
+      "entry_prob": 0.36,
+      "model_prob": 0.0898,
+      "edge": -0.5502,
+      "net_edge": 0.5387,
+      "size_usd": 5.0,
+      "forecast_temp_c": 31.5,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 31.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-31T04:31:41.225250+00:00",
+      "entry_fee": 0.16,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -167929,5 +167957,5 @@
   "n_lost": 4330,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-31T04:02:07.464687+00:00"
+  "last_updated": "2026-12-31T04:31:41.226174+00:00"
 }
