@@ -1,5 +1,5 @@
 {
-  "bankroll": 7477.263799999906,
+  "bankroll": 7472.056299999906,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -669,6 +669,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-31T11:38:00.273045+00:00",
       "entry_fee": 0.1537,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "milan-daily-weather",
+      "event_date": "2026-12-31",
+      "question": "Will the highest temperature in Milan be 6\u00b0C on December 31?",
+      "condition_id": "0x022f13455ce22f77192c1a6f107d93361f000b00000000000000000000000500",
+      "temp_str": "6\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "987800512409804009019488865608352217904483606874647197796186613768085570817",
+      "token_yes": "987800512409804009019488865608352217904483606874647197796186613768085570816",
+      "model_prob_gaussian": 0.33905312041498714,
+      "entry_prob": 0.17000000000000004,
+      "model_prob": 0.3391,
+      "edge": -0.4909,
+      "net_edge": 0.4838,
+      "size_usd": 5.0,
+      "forecast_temp_c": 6.7,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 6.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-31T13:10:28.875598+00:00",
+      "entry_fee": 0.2075,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -168293,5 +168321,5 @@
   "n_lost": 4331,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-31T12:09:16.210564+00:00"
+  "last_updated": "2026-12-31T13:10:28.876577+00:00"
 }
