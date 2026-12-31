@@ -1,5 +1,5 @@
 {
-  "bankroll": 7497.872599999904,
+  "bankroll": 7492.672599999904,
   "initial_bankroll": 10000,
   "positions": [
     {
@@ -501,6 +501,34 @@
       "status": "OPEN",
       "opened_at": "2026-12-31T06:39:39.420716+00:00",
       "entry_fee": 0.1762,
+      "closed_at": "",
+      "pnl_usd": 0.0,
+      "resolved_temp": null,
+      "obs_source": "metar"
+    },
+    {
+      "series_slug": "lucknow-daily-weather",
+      "event_date": "2026-12-31",
+      "question": "Will the highest temperature in Lucknow be 19\u00b0C on December 31?",
+      "condition_id": "0x02d8df524ab74f165ea05ae55e86977e27000b00000000000000000000000400",
+      "temp_str": "19\u00b0C",
+      "direction": "BUY_NO",
+      "token_id": "1287805971178143299506345581698839513425472294291974165578522152556438750209",
+      "token_yes": "1287805971178143299506345581698839513425472294291974165578522152556438750208",
+      "model_prob_gaussian": 0.48946186884544657,
+      "entry_prob": 0.19999999999999996,
+      "model_prob": 0.4895,
+      "edge": -0.3105,
+      "net_edge": 0.3025,
+      "size_usd": 5.0,
+      "forecast_temp_c": 18.7,
+      "forecast_horizon_days": 0,
+      "data_source": "observation",
+      "observed_max_c": 19.0,
+      "source_model": "band_rule",
+      "status": "OPEN",
+      "opened_at": "2026-12-31T08:10:00.721148+00:00",
+      "entry_fee": 0.2,
       "closed_at": "",
       "pnl_usd": 0.0,
       "resolved_temp": null,
@@ -168097,5 +168125,5 @@
   "n_lost": 4331,
   "n_expired": 9,
   "created_at": "2026-04-23T04:21:15.978125+00:00",
-  "last_updated": "2026-12-31T07:37:35.883256+00:00"
+  "last_updated": "2026-12-31T08:10:00.721845+00:00"
 }
